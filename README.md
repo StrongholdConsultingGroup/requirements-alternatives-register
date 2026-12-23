@@ -1,6 +1,6 @@
 # Requirements & Alternatives Register
 
-**Current version:** 1.1 (2026-12-17). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+**Current version:** 1.2 (2026-12-23). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
 
 Capture what a project must deliver, and why, before anyone picks a solution. Start from the problem and the business objectives, write requirements in plain English, rank them with MoSCoW, then screen the alternatives against the must-haves.
 
@@ -48,3 +48,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | 1.0 | December 2026 | First release. |
 
 | 1.1 | 2026-12-17 | New VERSION section on the ReadMe. |
+| 1.2 | 2026-12-23 | Traceability: two new Requirements columns, Design element (where the solution meets each requirement) and Test / acceptance check (what proves it), with a How To step and ReadMe note. |
